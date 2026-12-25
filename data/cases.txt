@@ -1,0 +1,32 @@
+analytics|3 2 1 0 0 1 1 1
+Used Python and SQL to analyze checkout abandonment and built a Tableau funnel dashboard.|Measure conversion, query event logs with SQL and visualize customer journeys in Tableau.
+用 Python 和 SQL 分析结算流失，制作 Tableau 漏斗看板。|用 SQL 查询事件日志，衡量转化率并用 Tableau 展示客户路径。
+Analicé el abandono de compras con Python y SQL y creé un panel de embudo en Tableau.|Medir la conversión, consultar eventos con SQL y visualizar el recorrido del cliente en Tableau.
+product|2 3 2 0 1 1 1 2
+Prioritized onboarding features after user research. Coordinated an A/B test and tracked activation in SQL.|Own product management for signup, conduct user research and plan A/B testing with engineering.
+通过用户调研确定注册功能优先级，协调 A/B测试并用 SQL 跟踪激活率。|负责注册流程的产品管理，开展用户研究并与工程团队设计 A/B测试。
+Prioricé funciones de registro tras investigar a usuarios. Coordiné pruebas A/B y medí la activación con SQL.|Gestionar el registro, realizar investigación de usuarios y planificar pruebas A/B con ingeniería.
+design|0 2 3 0 1 0 0 1
+Interviewed new customers and iterated interactive Figma prototypes after usability tests.|Create accessible mobile interfaces in Figma and conduct UX design studies with users.
+访谈新客户，通过可用性测试迭代 Figma 交互原型。|使用 Figma 设计无障碍移动界面，进行用户体验设计研究。
+Entrevisté a clientes nuevos y ajusté prototipos de Figma tras pruebas de usabilidad.|Crear interfaces móviles accesibles en Figma y realizar estudios de diseño UX con usuarios.
+backend|1 0 0 3 1 1 2 0
+Built a REST API with Python and FastAPI, tuned PostgreSQL queries and packaged services in Docker.|Maintain database services using PostgreSQL, implement endpoints with FastAPI and test the REST API.
+用 Python 和 FastAPI 开发 REST API，优化 PostgreSQL 查询，用 Docker 打包服务。|维护 PostgreSQL 数据库服务，用 FastAPI 实现接口并测试 REST API。
+Desarrollé una API REST con Python y FastAPI, optimicé PostgreSQL y empaqueté servicios en Docker.|Mantener servicios PostgreSQL, implementar rutas con FastAPI y probar la API REST.
+mobile|0 1 1 1 3 0 0 0
+Implemented Kotlin navigation, offline caching and REST API calls in an Android parking app.|Build native Android screens with Kotlin and Jetpack Compose and handle offline state.
+用 Kotlin 实现安卓停车应用导航、离线缓存和 REST API 调用。|使用 Kotlin 和 Jetpack Compose 开发安卓原生界面并处理离线状态。
+Implementé navegación, caché sin conexión y llamadas a una API REST con Kotlin en Android.|Crear pantallas Android con Kotlin y Jetpack Compose y gestionar el estado sin conexión.
+ml|2 0 0 1 0 3 1 0
+Trained PyTorch classifiers in Python and compared prediction errors across customer cohorts.|Develop machine learning models for classification in PyTorch and evaluate generalization in Python.
+使用 Python 训练 PyTorch 分类器，比较不同客户群体的预测误差。|用 PyTorch 开发机器学习分类模型，并用 Python 评估泛化性能。
+Entrené clasificadores con PyTorch en Python y comparé errores entre grupos de clientes.|Desarrollar modelos de aprendizaje automático para clasificación con PyTorch y evaluar su generalización en Python.
+cloud|0 0 0 2 0 0 3 0
+Automated AWS deployments with Kubernetes and Docker, monitored Linux services and handled outages.|Operate Linux clusters on AWS, troubleshoot Kubernetes deployments and improve reliability.
+用 Kubernetes 和 Docker 自动部署 AWS 服务，监控 Linux 服务并处理故障。|运维 AWS 上的 Linux 集群，排查 Kubernetes 部署故障并提高可靠性。
+Automaticé despliegues en AWS con Kubernetes y Docker, supervisé servicios Linux y resolví incidencias.|Administrar clústeres Linux en AWS, diagnosticar fallos de Kubernetes y mejorar la disponibilidad.
+growth|2 2 1 0 0 0 0 3
+Ran email campaigns, measured retention in Excel and tested audience segments through A/B testing.|Plan acquisition campaigns, conduct market research and use Excel to evaluate marketing spend.
+负责邮件营销，在 Excel 分析留存并通过 A/B测试比较受众分群。|策划获客活动，开展市场调研，用 Excel 评估营销投入。
+Gestioné campañas de correo, medí la retención en Excel y comparé segmentos con pruebas A/B.|Planificar campañas de captación, realizar investigación de mercados y evaluar el gasto en Excel.
